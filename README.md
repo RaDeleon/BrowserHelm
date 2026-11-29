@@ -134,6 +134,8 @@ Delegation off and on took nearly the same total time in this pass, with off usi
 
 See the [full retest report](docs/validation/2026-10-11-six-case-retest-0.4.12.md), [original pilot](docs/validation/2026-10-11-six-case-pilot.md), [reproducible workload and settings](docs/six-case-benchmark.md), and [fix validation](docs/validation/0.4.12-pilot-fixes.md). Raw traces and usage are retained locally under ignored `dist/benchmarks/`; neither pilot was overwritten.
 
+The six cases are also available as a standalone, agent-neutral harness that anyone can rerun against their own browser agent: [browser-agent-evals](https://github.com/RaDeleon/browser-agent-evals). The suite in `benchmarks/six_cases/` and the results above stay here unchanged.
+
 ## Capabilities
 
 | Capability | Behavior |
